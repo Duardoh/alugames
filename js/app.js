@@ -32,6 +32,7 @@ function alterarStatus(idJogo){
 
 
 /*
+    //Verifica se o elemento possui a determinada classe
     if (imagemDoJogo.classList.contains("dashboard__item__img--rented")) {
         imagemDoJogo.classList.remove("dashboard__item__img--rented");
     } else {
